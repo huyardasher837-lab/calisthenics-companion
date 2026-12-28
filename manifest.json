@@ -1,0 +1,17 @@
+{
+  "name": "Calisthenics Companion",
+  "short_name": "Calisthenics",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d1714",
+  "theme_color": "#14231f",
+  "description": "Private 8-week calisthenics workout and recovery tracker.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
