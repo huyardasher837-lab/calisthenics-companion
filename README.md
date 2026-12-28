@@ -1,0 +1,2 @@
+# calisthenics-companion
+Fitness tracker
