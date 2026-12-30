@@ -1,19 +1,4 @@
-CALISTHENICS COMPANION — ANDROID SETUP
-
-This is a free, self-contained web app. It stores your logs in the browser on your device.
-
-TO PUT IT ON YOUR ANDROID HOME SCREEN:
-1. Host these files on an HTTPS static host (for example, a free GitHub Pages site).
-2. Open the published site in Chrome on your Android phone.
-3. Open Chrome's ⋮ menu and choose "Add to Home screen" or "Install app".
-4. Follow the prompt.
-
-The app works offline after it has been opened once while online, where service-worker support is available.
-
-IMPORTANT DATA NOTE:
-- Workout/check-in records are stored locally in that browser on that device.
-- Export a JSON backup regularly in Settings.
-- Clearing Chrome site data can erase the local logs.
-- Import a backup from Settings to restore logs.
-
-No account, paid API, analytics, or external library is required.
+Calisthenics Companion V2 prototype
+Upload all five files to the root of a GitHub repository and enable GitHub Pages from main / (root).
+Includes BodyForge XP/muscle levels, workout check-in and simple adaptive volume, workout history, backup export, and built-in workout guidance.
+The coach is NOT connected to a live AI model yet. Real AI requires a secure backend; never put private API keys in public files. XP is gamification, not a measurement of muscle growth. Data is stored locally in this browser; export backups regularly.
